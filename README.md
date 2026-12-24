@@ -6,6 +6,7 @@
     alt="Naveen Kumar R - React Frontend Developer"
   />
 </div>
+
 # 👋 Hi, I'm Naveen Kumar R
 
 ### 💻 React Frontend Developer | JavaScript Developer
