@@ -2,7 +2,7 @@
   <img
     src="./Maroon React Developer Portfolio Banner.png"
     width="100%"
-    style="max-height: 220px; object-fit: cover;"
+    style="max-height: 150px; object-fit: cover;"
     alt="Naveen Kumar R - React Frontend Developer"
   />
 </div>
