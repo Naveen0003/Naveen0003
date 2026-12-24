@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./Maroon React Developer Portfolio Banner.png" width="100%" alt="Naveen Kumar R - React Frontend Developer" />
+  <img src="./Maroon React Developer Banner.png" width="100%" alt="Naveen Kumar R - React Frontend Developer" />
 </div>
 
 # 👋 Hi, I'm Naveen Kumar R
